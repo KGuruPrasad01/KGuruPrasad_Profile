@@ -1,34 +1,54 @@
 # Hi, I'm K Guru Prasad 👋
 
-**DevSecOps & Cloud Infrastructure Engineer | AWS Solutions Architect | Linux Hardening & AI Automation**
+**Technical Support Engineer | AWS Certified Solutions Architect | Cloud & Automation**
 
-I build secure cloud infrastructure, automate CI/CD pipelines with built-in security checks, and develop local AI & CLI productivity tools on Linux.
+I'm a technical support professional with experience in enterprise IT operations, Lenovo Premier Support, manufacturing IT, and desktop support. I'm building on that foundation as I grow my skills in cloud infrastructure, development, and automation.
+
+📍 Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/k-guru-prasad) · [GitHub](https://github.com/KGuruPrasad01)
 
 ---
 
-### 🛡️ DevSecOps & Tech Stack
-- **Cloud & Security:** AWS (EC2, S3, IAM, CloudWatch, EKS), Microsoft Azure, Oracle Cloud (OCI)
-- **Operating Systems & Hardening:** Ubuntu, Red Hat Enterprise Linux (RHEL), Amazon Linux (Permissions, SSH, `systemd`, SELinux/AppArmor)
-- **Infrastructure as Code & Config:** Terraform, Ansible
-- **Containers & Orchestration:** Docker, Podman, Kubernetes
-- **CI/CD & DevSecOps Practices:** Git, GitHub Actions, Jenkins, Secrets Management, Container & IaC Security
-- **Scripting & AI Automation:** Python, Bash, n8n, Ollama
+### 🧰 Technical Skills
+
+- **Development & databases:** Python scripting, SQL (AWS RDS), Git, GitHub
+- **Cloud:** AWS (EC2, S3, VPC, IAM, CloudWatch), Azure foundations
+- **Containers & CI/CD:** Docker, Jenkins, GitHub webhooks
+- **Automation:** n8n, Power Automate, GitHub Copilot, Gemini
+- **Operating systems & support:** Linux (RHEL), Windows Server, enterprise desktop support, hardware troubleshooting
+
+---
+
+### 💼 Experience
+
+- **L1 Technical Support Engineer — Joules to Watts (Lenovo Premier Support)** · Apr 2025–Present — Provide Lenovo Premier support for commercial business laptops, performing advanced hardware and operating-system diagnostics and resolving issues within enterprise SLAs.
+
+- **Consultant, MFG IT Engineer — Newwave Computing Limited** · May 2024–Apr 2025 — Supported manufacturing-floor IT systems, equipment tracking, Windows Server administration, access reviews, and system backups.
+
+- **Consultant, IT Desktop Support Engineer — Newwave Computing Limited** · Jun 2022–May 2024 — Delivered on-site and remote enterprise desktop support, including user access, Microsoft 365 administration, DNS/IP configuration, and IT asset deployment.
+
+---
+
+### 🚀 Projects & Training
+
+- **2048 Game Deployment (Docker & AWS EC2):** Containerized a web application and deployed it to an EC2 instance with persistent EBS storage as a practical lab project.
+- **Cloud & DevOps Automation Track — Learnmore Technologies:** Practical training in Python, cloud architecture, and Git/GitHub.
 
 ---
 
 ### 📜 Certifications
-- **AWS Certified Solutions Architect**
-- **Microsoft Certified: Azure Administrator Associate (AZ-104)**
+
+- AWS Certified Solutions Architect — Learnmore Technologies
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Certificate in Chip-Level Laptop & Desktop Hardware Troubleshooting
 
 ---
 
-### 🚀 Featured Projects
-- **`cmdhelp` (Linux CLI Lookup Tool):** A fast, Python- and `fzf`-powered command-line reference tool with categorized cheatsheets for Linux administration and system hardening.
-- **Automated Cloud Infrastructure (Terraform & Ansible):** Reproducible, version-controlled infrastructure provisioning with strict `.gitignore` secret hygiene.
-- **Local AI & DevSecOps Workflows:** Self-hosted security and automation pipelines built with `n8n`, `Ollama`, and Ubuntu shell scripting.
+### 🎓 Education
+
+**Bachelor of Computer Applications (BCA)** — St. Vincent Pallotti College, Bengaluru
 
 ---
 
-### 📫 Connect With Me
-- **GitHub:** [@KGuruPrasad01](https://github.com/KGuruPrasad01)
-- **Current Focus:** DevSecOps Engineering, Linux Security Hardening, Cloud Infrastructure & AI Automation
+### 🔭 Current Focus
+
+Developing my skills in Python, cloud infrastructure, containers, and automation while bringing my enterprise troubleshooting and customer-support experience to new technical challenges.
