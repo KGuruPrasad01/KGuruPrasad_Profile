@@ -1,54 +1,61 @@
-# Hi, I'm K Guru Prasad 👋
+# Hi, I'm Guru Prasad K 👋
 
-**Technical Support Engineer | AWS Certified Solutions Architect | Cloud & Automation**
+**DevSecOps & Cloud Infrastructure Engineer | AWS Solutions Architect & Azure Admin | IT Operations & AI Automation**
 
-I'm a technical support professional with experience in enterprise IT operations, Lenovo Premier Support, manufacturing IT, and desktop support. I'm building on that foundation as I grow my skills in cloud infrastructure, development, and automation.
-
-📍 Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/k-guru-prasad) · [GitHub](https://github.com/KGuruPrasad01)
+I bridge **3+ years of enterprise IT infrastructure & server operations experience** with **DevSecOps, cloud automation, and local AI workflows**. Currently transitioning from enterprise technical support into Cloud & DevSecOps engineering—building secure, automated infrastructure on AWS, Azure, and Linux.
 
 ---
 
-### 🧰 Technical Skills
+### 💼 Experience & Background
 
-- **Development & databases:** Python scripting, SQL (AWS RDS), Git, GitHub
-- **Cloud:** AWS (EC2, S3, VPC, IAM, CloudWatch), Azure foundations
-- **Containers & CI/CD:** Docker, Jenkins, GitHub webhooks
-- **Automation:** n8n, Power Automate, GitHub Copilot, Gemini
-- **Operating systems & support:** Linux (RHEL), Windows Server, enterprise desktop support, hardware troubleshooting
-
----
-
-### 💼 Experience
-
-- **L1 Technical Support Engineer — Joules to Watts (Lenovo Premier Support)** · Apr 2025–Present — Provide Lenovo Premier support for commercial business laptops, performing advanced hardware and operating-system diagnostics and resolving issues within enterprise SLAs.
-
-- **Consultant, MFG IT Engineer — Newwave Computing Limited** · May 2024–Apr 2025 — Supported manufacturing-floor IT systems, equipment tracking, Windows Server administration, access reviews, and system backups.
-
-- **Consultant, IT Desktop Support Engineer — Newwave Computing Limited** · Jun 2022–May 2024 — Delivered on-site and remote enterprise desktop support, including user access, Microsoft 365 administration, DNS/IP configuration, and IT asset deployment.
+- **L1 Technical Support Engineer (Lenovo Premier Support)** — *Joules to Watts (J2W)* *(Apr 2025 – Present)*
+  - Delivering high-tier OS and hardware diagnostics for enterprise clients under strict SLAs.
+- **Consultant – MFG IT Engineer** — *Newwave Computing Limited* *(May 2024 – Apr 2025)*
+  - Administered Windows Server environments, performed compliance access reviews, managed critical system backups, and oversaw manufacturing floor IT systems.
+- **Consultant – IT Desktop Support Engineer** — *Newwave Computing Limited* *(Jun 2022 – May 2024)*
+  - Managed user access control, DNS/IP network configurations, M365 administration, and enterprise IT asset deployments.
 
 ---
 
-### 🚀 Projects & Training
+### 🛡️ DevSecOps, Cloud & IT Tech Stack
 
-- **2048 Game Deployment (Docker & AWS EC2):** Containerized a web application and deployed it to an EC2 instance with persistent EBS storage as a practical lab project.
-- **Cloud & DevOps Automation Track — Learnmore Technologies:** Practical training in Python, cloud architecture, and Git/GitHub.
+- **Cloud & Databases:** AWS (EC2, S3, VPC, IAM, CloudWatch, RDS/SQL), Microsoft Azure
+- **Operating Systems & Servers:** Linux (RHEL, Ubuntu), Windows Server, Enterprise Hardware & Network Diagnostics (DNS/IP)
+- **Infrastructure as Code (IaC) & Config:** Terraform, Ansible
+- **Containers & CI/CD:** Docker, Podman, Kubernetes, Jenkins, Git, GitHub Actions & Webhooks
+- **Automation & AI Workflows:** Python, Bash, n8n, Power Automate, Ollama, GitHub Copilot
 
----
+#### 🔒 DevSecOps Security Toolchain
 
-### 📜 Certifications
-
-- AWS Certified Solutions Architect — Learnmore Technologies
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Certificate in Chip-Level Laptop & Desktop Hardware Troubleshooting
-
----
-
-### 🎓 Education
-
-**Bachelor of Computer Applications (BCA)** — St. Vincent Pallotti College, Bengaluru
+- **Secrets & Identity Management:** Gitleaks, TruffleHog, GitGuardian, HashiCorp Vault, AWS Secrets Manager, AWS IAM
+- **SAST & SCA:** SonarQube, Semgrep, Bandit, OWASP Dependency-Check, Snyk
+- **Container & IaC Security:** Trivy, Grype, Clair, Docker Scout, Checkov, tfsec, Terrascan, kube-bench, Falco
+- **DAST:** OWASP ZAP
 
 ---
 
-### 🔭 Current Focus
+### 🚀 Featured Projects & Labs
 
-Developing my skills in Python, cloud infrastructure, containers, and automation while bringing my enterprise troubleshooting and customer-support experience to new technical challenges.
+- **`cmdhelp` (Linux CLI Lookup Tool):** A fast, Python- and `fzf`-powered command-line reference utility backed by a categorized JSON knowledge base for Linux administration and system hardening.
+- **2048 Game Deployment (Docker & AWS EC2):** Containerized a web application using Docker and deployed it onto an AWS EC2 instance with persistent EBS storage.
+- **DevSecOps CI/CD Pipeline:** Automated build and deployment workflow integrating secret scanning (`Gitleaks`), SAST (`Semgrep`), IaC auditing (`Checkov`), and container vulnerability scanning (`Trivy`).
+- **Local AI & Workflow Automation:** Self-hosted automation pipelines combining `n8n`, `Ollama`, Power Automate, and Python/Bash scripting.
+
+---
+
+### 📜 Certifications & Education
+
+- **AWS Certified Solutions Architect** — *Learnmore Technologies*
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)**
+- **Certification in Chip-Level Laptop & Desktop Hardware Troubleshooting**
+- **Bachelor of Computer Applications (BCA)** — *St. Vincent Pallotti College, Bengaluru*
+
+---
+
+### 📫 Connect With Me
+
+- **Location:** Bengaluru, India
+- **LinkedIn:** [linkedin.com/in/k-guru-prasad](https://www.linkedin.com/in/k-guru-prasad)
+- **Email:** [guru2024g3@outlook.com](mailto:guru2024g3@outlook.com)
+- **GitHub:** [@KGuruPrasad01](https://github.com/KGuruPrasad01)
+- **Contact Number:** +91 9448688539
